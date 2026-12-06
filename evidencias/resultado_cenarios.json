@@ -1,0 +1,214 @@
+{
+  "independent": {
+    "number_of_rounds": 1,
+    "per_round": [
+      {
+        "fifo_valid": true,
+        "complete": true,
+        "states_equal": true,
+        "retransmissions": 10
+      }
+    ],
+    "final_states": {
+      "A": [
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A1",
+          "holder": "Ana"
+        },
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A2",
+          "holder": "Bruno"
+        }
+      ],
+      "B": [
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A1",
+          "holder": "Ana"
+        },
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A2",
+          "holder": "Bruno"
+        }
+      ],
+      "C": [
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A1",
+          "holder": "Ana"
+        },
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A2",
+          "holder": "Bruno"
+        }
+      ]
+    },
+    "final_states_equal": true
+  },
+  "fifo": {
+    "number_of_rounds": 1,
+    "per_round": [
+      {
+        "fifo_valid": true,
+        "complete": true,
+        "states_equal": true,
+        "retransmissions": 10
+      }
+    ],
+    "final_states": {
+      "A": [
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A1",
+          "holder": null
+        },
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A2",
+          "holder": null
+        }
+      ],
+      "B": [
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A1",
+          "holder": null
+        },
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A2",
+          "holder": null
+        }
+      ],
+      "C": [
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A1",
+          "holder": null
+        },
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A2",
+          "holder": null
+        }
+      ]
+    },
+    "final_states_equal": true
+  },
+  "workflow": {
+    "number_of_rounds": 3,
+    "per_round": [
+      {
+        "fifo_valid": true,
+        "complete": true,
+        "states_equal": true,
+        "retransmissions": 8
+      },
+      {
+        "fifo_valid": true,
+        "complete": true,
+        "states_equal": true,
+        "retransmissions": 8
+      },
+      {
+        "fifo_valid": true,
+        "complete": true,
+        "states_equal": true,
+        "retransmissions": 8
+      }
+    ],
+    "final_states": {
+      "A": [
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A1",
+          "holder": "Carla"
+        },
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A2",
+          "holder": null
+        }
+      ],
+      "B": [
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A1",
+          "holder": "Carla"
+        },
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A2",
+          "holder": null
+        }
+      ],
+      "C": [
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A1",
+          "holder": "Carla"
+        },
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A2",
+          "holder": null
+        }
+      ]
+    },
+    "final_states_equal": true
+  },
+  "conflict": {
+    "number_of_rounds": 1,
+    "per_round": [
+      {
+        "fifo_valid": true,
+        "complete": true,
+        "states_equal": false,
+        "retransmissions": 10
+      }
+    ],
+    "final_states": {
+      "A": [
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A1",
+          "holder": "Ana"
+        },
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A2",
+          "holder": null
+        }
+      ],
+      "B": [
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A1",
+          "holder": "Bruno"
+        },
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A2",
+          "holder": null
+        }
+      ],
+      "C": [
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A1",
+          "holder": "Bruno"
+        },
+        {
+          "event_id": "concert-2026",
+          "seat_id": "A2",
+          "holder": null
+        }
+      ]
+    },
+    "final_states_equal": false
+  }
+}

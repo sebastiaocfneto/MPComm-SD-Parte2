@@ -1,0 +1,10 @@
+# A sample of real read and write operations across replicas
+status
+reserve A A1 Ana
+status
+cancel B A1 Ana
+status
+race A2 Bruno Carla
+status
+history A
+quit

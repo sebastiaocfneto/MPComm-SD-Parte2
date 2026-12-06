@@ -1,0 +1,15 @@
+{
+  "seats": [["concert-2026", "A1"], ["concert-2026", "A2"]],
+  "rounds": [
+    {
+      "A": [{"command_id":"demo-01","op":"RESERVE","event_id":"concert-2026","seat_id":"A1","customer":"Ana"}],
+      "B": [],
+      "C": []
+    },
+    {
+      "A": [],
+      "B": [{"command_id":"demo-02","op":"CANCEL","event_id":"concert-2026","seat_id":"A1","customer":"Ana"}],
+      "C": [{"command_id":"demo-03","op":"RESERVE","event_id":"concert-2026","seat_id":"A2","customer":"Carla"}]
+    }
+  ]
+}
